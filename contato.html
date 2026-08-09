@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Marcos Vinicius de Oliveira</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="cabecalho-conteudo">
+      <a href="index.html" class="logo">Marcos Oliveira</a>
+
+      <button id="botao-menu" class="botao-menu" aria-label="Abrir menu">☰</button>
+
+      <nav id="menu-principal" class="menu-principal">
+        <ul>
+          <li><a href="index.html">Sobre mim</a></li>
+          <li><a href="formacao.html">Formação</a></li>
+          <li><a href="portfolio.html">Portfólio</a></li>
+          <li><a href="contato.html" class="ativo">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="botao-tema" class="botao-tema" aria-label="Alternar tema">🌙 Escuro</button>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <h1>Contato</h1>
+
+    <section class="secao">
+      <p>Preencha o formulário abaixo para falar comigo. Todos os campos são obrigatórios.</p>
+
+      <!-- O envio real não acontece aqui: o JavaScript apenas valida os campos
+           e simula o envio, como pedido na atividade -->
+      <form id="formulario-contato" class="formulario-contato" novalidate>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome">
+        <p id="erro-nome" class="mensagem-erro-campo"></p>
+
+        <label for="email">E-mail</label>
+        <input type="text" id="email" name="email">
+        <p id="erro-email" class="mensagem-erro-campo"></p>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem"></textarea>
+        <p id="erro-mensagem" class="mensagem-erro-campo"></p>
+
+        <button type="submit">Enviar mensagem</button>
+
+        <div id="mensagem-status" class="mensagem-status"></div>
+      </form>
+
+      <div class="dados-contato">
+        <h2>Outros meios de contato</h2>
+        <p>E-mail: <a href="mailto:chimera90@gmail.com">chimera90@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/kiramarcos" target="_blank" rel="noopener">github.com/kiramarcos</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>&copy; 2026 Marcos Vinicius de Oliveira</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
